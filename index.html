@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atsar Al Qalam</title>
+    <link rel="icon" href="img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/output.css">
+</head>
+<body class="font-sans bg-neutral-950 text-white antialiased overflow-x-hidden">
+
+    <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 h-16 sm:h-20 flex items-center justify-between">
+            <a href="#beranda" class="flex items-center text-white min-w-0">
+                <span class="font-serif text-base sm:text-lg tracking-wide truncate">
+                    ATSAR<span class="italic font-normal"> AL QALAM</span>
+                </span>
+            </a>
+
+            <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-8 text-sm text-white/90">
+                <a href="#beranda" class="hover:text-white transition">Beranda</a>
+
+                <a href="#kontak" class="hover:text-white transition">Kirim Karya</a>
+
+                <div class="relative">
+                    <button id="blogDropdownBtn" type="button" class="flex items-center gap-1.5 hover:text-white transition cursor-pointer">
+                        <span>Lihat Karya</span>
+                        <svg class="w-3.5 h-3.5 transition-transform duration-200" id="blogChevron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+
+                    <div id="blogDropdownMenu" class="hidden absolute right-0 mt-3 w-48 bg-neutral-900 border border-white/10 rounded-md py-2 shadow-xl">
+                        <a href="#karya" class="block px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-white">Semua Tulisan</a>
+                        <a href="karya.html" class="block px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-white">Artikel</a>
+                        <a href="#karya" class="block px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-white">Opini</a>
+                    </div>
+                </div>
+            </nav>
+
+            <button id="mobileBtn" type="button" aria-label="Menu" class="md:hidden w-10 h-10 rounded-full bg-blue-600 hover:bg-blue-700 transition flex flex-col items-center justify-center gap-1.5 cursor-pointer shrink-0">
+                <span class="w-4 h-0.5 bg-white"></span>
+                <span class="w-4 h-0.5 bg-white"></span>
+                <span class="w-4 h-0.5 bg-white"></span>
+            </button>
+        </div>
+
+        <nav id="mobileMenu" aria-label="Navigasi Mobile" class="hidden md:hidden bg-black border-t border-white/10 px-6 py-5 space-y-4 text-sm">
+            <a href="#beranda" class="block text-white/90 hover:text-white">Beranda</a>
+            
+            <a href="#kontak" class="block text-white/90 hover:text-white">Kirim Karya</a>
+
+            <div>
+                <button id="mobileBlogBtn" type="button" class="w-full flex items-center justify-between text-white/90 hover:text-white cursor-pointer">
+                    <span>Lihat Karya</span>
+                    <svg class="w-3.5 h-3.5 transition-transform duration-200" id="mobileBlogChevron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                    </svg>
+                </button>
+                <div id="mobileBlogMenu" class="hidden mt-3 pl-4 space-y-3 border-l border-white/15">
+                    <a href="#karya" class="block text-white/75 hover:text-white">Semua Tulisan</a>
+                    <a href="karya.html" class="block text-white/75 hover:text-white">Artikel</a>
+                    <a href="#karya" class="block text-white/75 hover:text-white">Opini</a>
+                </div>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+        <section id="beranda" class="relative min-h-screen flex flex-col justify-between bg-cover bg-center" style="background-image: url('img/hero.jpeg')">
+            <div class="absolute inset-0 bg-neutral-950/75"></div>
+
+            <div class="relative z-10 max-w-7xl w-full mx-auto px-6 sm:px-8 md:px-12 lg:px-16 pt-28 md:pt-32 lg:pt-36 pb-12 md:pb-16 min-h-[calc(100vh-2.5rem)] flex flex-col justify-between">
+                <div class="my-auto md:my-0">
+                    <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-[5.25rem] leading-[1.1] sm:leading-[1.03] tracking-tight uppercase max-w-4xl">
+                        Setiap pena<br>
+                        meninggalkan jejak,<br>
+                        Setiap tulisan<br>
+                        mengabadikan pemikiran
+                    </h1>
+                </div>
+
+                <div class="pt-8 md:pt-0 flex flex-col md:flex-row md:items-end justify-between gap-6">
+                    <p class="text-sm text-white/75 leading-relaxed max-w-md">
+                        Ruang literasi dan karya tulis Divisi Kesusastraan HMPS BSA yang menghidupkan gagasan, catatan, dan pemikiran yang bermakna.
+                    </p>
+
+                    <div class="hidden md:flex items-center gap-3 shrink-0 text-right">
+                        <div>
+                            <p class="font-serif italic text-sm text-white leading-tight">Atsar Al Qalam</p>
+                            <p class="text-[10px] tracking-[0.22em] uppercase text-white/55 mt-0.5">Periode 2026 — 27</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative z-10 border-t border-white/15">
+                <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-3">
+                    <div class="py-5 sm:py-6 px-6 sm:px-8 md:px-12 lg:px-16 border-r border-white/15">
+                        <p class="font-serif text-2xl sm:text-3xl md:text-4xl text-white">50+</p>
+                        <p class="text-[10px] sm:text-[11px] tracking-[0.18em] uppercase text-white/55 mt-1">Karya Terupload</p>
+                    </div>
+                    <div class="py-5 sm:py-6 px-6 sm:px-8 md:px-12 md:border-r md:border-white/15">
+                        <p class="font-serif text-2xl sm:text-3xl md:text-4xl text-white">30+</p>
+                        <p class="text-[10px] sm:text-[11px] tracking-[0.18em] uppercase text-white/55 mt-1">Mahasiswa Mengirim</p>
+                    </div>
+                    <div class="col-span-2 md:col-span-1 py-5 sm:py-6 px-6 sm:px-8 md:px-12 lg:px-16 border-t border-white/15 md:border-t-0">
+                        <p class="font-serif text-2xl sm:text-3xl md:text-4xl text-white">2026</p>
+                        <p class="text-[10px] sm:text-[11px] tracking-[0.18em] uppercase text-white/55 mt-1">Tahun Periode</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="info" class="bg-white text-neutral-900 py-16 sm:py-20 md:py-28">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 md:px-12 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center">
+                <div>
+                    <img src="img/logo.png" alt="Tentang Atsar Al Qalam" class="w-full max-w-[260px] sm:max-w-sm md:max-w-full mx-auto aspect-square object-contain">
+                </div>
+
+                <div class="space-y-4 sm:space-y-5">
+                    <p class="text-sm font-medium text-blue-600">About Us</p>
+                    <h2 class="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-[2.6rem] leading-[1.15] font-bold text-neutral-950">
+                        Merawat Gagasan, Mengabadikan Jejak Pemikiran
+                    </h2>
+                    <p class="text-sm md:text-[15px] leading-relaxed text-neutral-600">
+                        Atsar Al Qalam merupakan salah satu program kerja Divisi Kesusastraan Himpunan Mahasiswa Program Studi Bahasa dan Sastra Arab (HMPS BSA) yang diwujudkan melalui platform publikasi digital. Website ini hadir sebagai ruang apresiasi, dokumentasi, sekaligus aktualisasi kreativitas mahasiswa dalam bidang kepenulisan dan kesusastraan.
+                    </p>
+                    <p class="text-sm md:text-[15px] leading-relaxed text-neutral-600">
+                        Melalui Atsar Al Qalam, mahasiswa diberikan ruang untuk mengunggah, mempublikasikan, dan mengarsipkan berbagai karya, mulai dari puisi, cerpen, esai, artikel, kritik sastra, hingga tulisan-tulisan kreatif lainnya. Platform ini menjadi ruang pertukaran gagasan, pengembangan intelektualitas, dan pembentukan tradisi literasi di lingkungan akademik.
+                    </p>
+                    <p class="text-sm md:text-[15px] leading-relaxed text-neutral-600">
+                        Kami percaya bahwa setiap tulisan menyimpan jejak pemikiran dan setiap gagasan memiliki kemungkinan untuk mengubah cara pandang. Sebab, pengetahuan tidak seharusnya berhenti di ruang kelas, dan karya tidak semestinya berakhir di dalam laci.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="karya" class="bg-white text-neutral-900 py-16 sm:py-20 md:py-28 border-t border-slate-200 overflow-x-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
+                <div class="pb-5 sm:pb-6 border-b border-slate-200">
+                    <h2 class="font-serif text-2xl sm:text-3xl md:text-[2.75rem] tracking-tight text-neutral-950">
+                        <span class="italic text-blue-600 font-normal">Cuplikan</span> Karya
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 items-center mt-8 sm:mt-12">
+                    <div class="order-2 lg:order-1 lg:col-span-4 space-y-5 sm:space-y-6">
+                        <div class="space-y-2 sm:space-y-3 min-h-[100px] sm:min-h-[140px]">
+                            <p id="karyaMeta" class="text-[11px] uppercase tracking-[0.2em] text-neutral-500">Puisi · Ahmad Fauzi</p>
+                            <h3 id="karyaTitle" class="text-xl sm:text-2xl md:text-3xl font-medium leading-snug text-neutral-950">
+                                Jejak Tinta di Ujung Senja
+                            </h3>
+                            <p id="karyaExcerpt" class="text-sm text-neutral-600 leading-relaxed pt-1">
+                                Sajak tentang ingatan, bahasa, dan kata-kata yang menolak tenggelam ditelan waktu di sudut ruang belajar.
+                            </p>
+                        </div>
+
+                        <div class="pt-4 sm:pt-5 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4">
+                            <a href="karya.html" class="inline-flex items-center gap-2 rounded-full border border-neutral-900 px-5 py-2.5 text-xs font-medium text-neutral-900 hover:bg-neutral-900 hover:text-white transition">
+                                <span>Lihat Selengkapnya</span>
+                                <span aria-hidden="true">↗</span>
+                            </a>
+                            <p id="karyaCounter" class="text-xs font-medium tracking-widest text-neutral-500">
+                                <span class="text-neutral-950">01</span> / 04
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="order-1 lg:order-2 lg:col-span-8 flex flex-col gap-5">
+                        <div class="flex items-center justify-center gap-3 sm:gap-5">
+                            <button id="prevSlide" type="button" aria-label="Karya sebelumnya" class="hidden lg:flex shrink-0 w-9 h-9 rounded-full hover:bg-slate-100 items-center justify-center text-neutral-700 hover:text-neutral-950 transition cursor-pointer">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+                                </svg>
+                            </button>
+
+                            <div class="flex items-center justify-center gap-3 sm:gap-5 w-[132%] sm:w-full max-w-2xl shrink-0 sm:shrink">
+                                <button id="cardPrev" type="button" aria-label="Lihat karya sebelumnya" class="w-1/4 aspect-[3/4] rounded-xl bg-slate-100 border border-slate-200 opacity-50 hover:opacity-80 transition cursor-pointer overflow-hidden shrink-0">
+                                    <img class="prev-img w-full h-full object-cover" src="img/karya-opini.jpg" alt="Menghidupkan Kembali Budaya Diskusi Kampus">
+                                </button>
+
+                                <article id="cardActive" class="w-2/4 aspect-[3/4] rounded-xl bg-slate-100 border border-slate-200 shadow-xl overflow-hidden transition-all duration-300 shrink-0">
+                                    <img class="active-img w-full h-full object-cover" src="img/karya-puisi.jpg" alt="Jejak Tinta di Ujung Senja">
+                                </article>
+
+                                <button id="cardNext" type="button" aria-label="Lihat karya berikutnya" class="w-1/4 aspect-[3/4] rounded-xl bg-slate-100 border border-slate-200 opacity-50 hover:opacity-80 transition cursor-pointer overflow-hidden shrink-0">
+                                    <img class="next-img w-full h-full object-cover" src="img/karya-esai.jpg" alt="Menulis di Era Informasi Cepat">
+                                </button>
+                            </div>
+
+                            <button id="nextSlide" type="button" aria-label="Karya berikutnya" class="hidden lg:flex shrink-0 w-9 h-9 rounded-full hover:bg-slate-100 items-center justify-center text-neutral-700 hover:text-neutral-950 transition cursor-pointer">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="flex lg:hidden items-center justify-between px-2">
+                            <button id="prevSlideMobile" type="button" aria-label="Karya sebelumnya" class="w-9 h-9 rounded-full hover:bg-slate-100 flex items-center justify-center text-neutral-700 hover:text-neutral-950 transition cursor-pointer">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+                                </svg>
+                            </button>
+
+                            <div id="karyaDots" class="flex items-center gap-2"></div>
+
+                            <button id="nextSlideMobile" type="button" aria-label="Karya berikutnya" class="w-9 h-9 rounded-full hover:bg-slate-100 flex items-center justify-center text-neutral-700 hover:text-neutral-950 transition cursor-pointer">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak" class="bg-white text-neutral-900 py-16 sm:py-20 md:py-28 border-t border-slate-200">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 md:px-12 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-start">
+                <div class="space-y-4 sm:space-y-5">
+                    <p class="text-sm font-medium text-blue-600">Kirim Karya</p>
+                    <h2 class="font-serif text-2xl sm:text-3xl md:text-4xl font-bold leading-tight text-neutral-950">
+                        Punya Tulisan yang Ingin Diabadikan?
+                    </h2>
+                    <p class="text-sm md:text-[15px] text-neutral-600 leading-relaxed">
+                        Kirimkan gagasan, judul karya, atau pertanyaanmu melalui formulir ini. Tim Divisi Kesusastraan HMPS BSA akan meninjau pesanmu secepatnya.
+                    </p>
+                    <p class="font-serif italic text-base text-neutral-800 pt-2">
+                        “Atsar Al Qalam — setiap pena meninggalkan jejak, setiap tulisan mengabadikan pemikiran.”
+                    </p>
+                </div>
+
+                <form id="contactForm" novalidate class="space-y-4 bg-white p-5 sm:p-6 md:p-8 rounded-xl border border-slate-200">
+                    <div>
+                        <label for="nama" class="block text-xs uppercase tracking-wider text-neutral-600 mb-2">Nama Lengkap</label>
+                        <input id="nama" name="nama" type="text" placeholder="Masukkan nama lengkap" class="w-full px-4 py-3 rounded-lg bg-white border border-slate-300 text-sm text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:border-blue-600">
+                    </div>
+
+                    <div>
+                        <label for="email" class="block text-xs uppercase tracking-wider text-neutral-600 mb-2">Email</label>
+                        <input id="email" name="email" type="email" placeholder="nama@email.com" class="w-full px-4 py-3 rounded-lg bg-white border border-slate-300 text-sm text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:border-blue-600">
+                    </div>
+
+                    <div>
+                        <label for="kategori" class="block text-xs uppercase tracking-wider text-neutral-600 mb-2">Kategori Karya</label>
+                        <select id="kategori" name="kategori" class="w-full px-4 py-3 rounded-lg bg-white border border-slate-300 text-sm text-neutral-900 focus:outline-none focus:border-blue-600">
+                            <option value="Puisi">Puisi</option>
+                            <option value="Cerpen">Cerpen</option>
+                            <option value="Esai">Esai</option>
+                            <option value="Artikel">Artikel</option>
+                            <option value="Kritik Sastra">Kritik Sastra</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="judul" class="block text-xs uppercase tracking-wider text-neutral-600 mb-2">Judul Karya</label>
+                        <input id="judul" name="judul" type="text" placeholder="Masukkan judul karyamu" class="w-full px-4 py-3 rounded-lg bg-white border border-slate-300 text-sm text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:border-blue-600">
+                    </div>
+
+                    <div>
+                        <label for="pesan" class="block text-xs uppercase tracking-wider text-neutral-600 mb-2">Deskripsi Singkat</label>
+                        <textarea id="pesan" name="pesan" rows="4" placeholder="Tuliskan ringkasan singkat karyamu..." class="w-full px-4 py-3 rounded-lg bg-white border border-slate-300 text-sm text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:border-blue-600"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-3 rounded-lg bg-neutral-950 hover:bg-neutral-800 text-white text-sm font-medium transition cursor-pointer">
+                        Kirim Karya
+                    </button>
+
+                    <p id="formMessage" class="hidden text-sm pt-1"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#1c1c1c] text-white/70 border-t border-white/10 py-8 sm:py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-center md:text-left">
+            <p>&copy; 2026 Atsar Al Qalam - Divisi Kesusastraan HMPS BSA.</p>
+            <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+                <a href="#beranda" class="hover:text-white transition">Beranda</a>
+                <a href="#karya" class="hover:text-white transition">Karya</a>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="script/script.js"></script>
+</body>
+</html>
