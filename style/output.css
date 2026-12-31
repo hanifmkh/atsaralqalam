@@ -28,7 +28,6 @@
     --container-sm: 24rem;
     --container-md: 28rem;
     --container-2xl: 42rem;
-    --container-4xl: 56rem;
     --container-5xl: 64rem;
     --container-6xl: 72rem;
     --container-7xl: 80rem;
@@ -48,10 +47,10 @@
     --text-3xl--line-height: calc(2.25 / 1.875);
     --text-4xl: 2.25rem;
     --text-4xl--line-height: calc(2.5 / 2.25);
-    --text-5xl: 3rem;
-    --text-5xl--line-height: 1;
     --text-6xl: 3.75rem;
     --text-6xl--line-height: 1;
+    --text-7xl: 4.5rem;
+    --text-7xl--line-height: 1;
     --font-weight-normal: 400;
     --font-weight-medium: 500;
     --font-weight-bold: 700;
@@ -644,10 +643,6 @@
     font-size: var(--text-2xl);
     line-height: var(--tw-leading, var(--text-2xl--line-height));
   }
-  .text-4xl {
-    font-size: var(--text-4xl);
-    line-height: var(--tw-leading, var(--text-4xl--line-height));
-  }
   .text-base {
     font-size: var(--text-base);
     line-height: var(--tw-leading, var(--text-base--line-height));
@@ -664,15 +659,18 @@
     font-size: var(--text-xs);
     line-height: var(--tw-leading, var(--text-xs--line-height));
   }
+  .text-\[2\.5rem\] {
+    font-size: 2.5rem;
+  }
   .text-\[10px\] {
     font-size: 10px;
   }
   .text-\[11px\] {
     font-size: 11px;
   }
-  .leading-\[1\.08\] {
-    --tw-leading: 1.08;
-    line-height: 1.08;
+  .leading-\[1\.02\] {
+    --tw-leading: 1.02;
+    line-height: 1.02;
   }
   .leading-\[1\.15\] {
     --tw-leading: 1.15;
@@ -954,9 +952,9 @@
       font-size: var(--text-3xl);
       line-height: var(--tw-leading, var(--text-3xl--line-height));
     }
-    .sm\:text-5xl {
-      font-size: var(--text-5xl);
-      line-height: var(--tw-leading, var(--text-5xl--line-height));
+    .sm\:text-6xl {
+      font-size: var(--text-6xl);
+      line-height: var(--tw-leading, var(--text-6xl--line-height));
     }
     .sm\:text-lg {
       font-size: var(--text-lg);
@@ -965,9 +963,9 @@
     .sm\:text-\[11px\] {
       font-size: 11px;
     }
-    .sm\:leading-\[1\.05\] {
-      --tw-leading: 1.05;
-      line-height: 1.05;
+    .sm\:leading-\[0\.98\] {
+      --tw-leading: 0.98;
+      line-height: 0.98;
     }
   }
   @media (width >= 48rem) {
@@ -1046,9 +1044,9 @@
       font-size: var(--text-4xl);
       line-height: var(--tw-leading, var(--text-4xl--line-height));
     }
-    .md\:text-6xl {
-      font-size: var(--text-6xl);
-      line-height: var(--tw-leading, var(--text-6xl--line-height));
+    .md\:text-7xl {
+      font-size: var(--text-7xl);
+      line-height: var(--tw-leading, var(--text-7xl--line-height));
     }
     .md\:text-\[2\.75rem\] {
       font-size: 2.75rem;
@@ -1088,13 +1086,13 @@
     .lg\:text-\[2\.6rem\] {
       font-size: 2.6rem;
     }
-    .lg\:text-\[4\.5rem\] {
-      font-size: 4.5rem;
+    .lg\:text-\[5\.25rem\] {
+      font-size: 5.25rem;
     }
   }
   @media (width >= 80rem) {
-    .xl\:text-\[5rem\] {
-      font-size: 5rem;
+    .xl\:text-\[6rem\] {
+      font-size: 6rem;
     }
   }
 }
